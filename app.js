@@ -1,15 +1,20 @@
 async function loadContent() {
   const res = await fetch('content.json');
   const data = await res.json();
-  applySeo(data.seo);
-  renderNav(data.nav);
-  renderHero(data.hero);
-  renderAbout(data.about);
-  renderSkills(data.skills);
-  renderExperience(data.experience);
-  renderProjects(data.projects);
-  renderContact(data.contact, data.footer);
-  renderStructuredData(data);
+  const steps = [
+    ['seo', () => applySeo(data.seo)],
+    ['nav', () => renderNav(data.nav)],
+    ['hero', () => renderHero(data.hero)],
+    ['about', () => renderAbout(data.about)],
+    ['skills', () => renderSkills(data.skills)],
+    ['experience', () => renderExperience(data.experience)],
+    ['projects', () => renderProjects(data.projects)],
+    ['contact', () => renderContact(data.contact, data.footer)],
+    ['structuredData', () => renderStructuredData(data)]
+  ];
+  for (const [name, fn] of steps) {
+    try { fn(); } catch (err) { console.error('Section failed to render:', name, err); }
+  }
 }
 
 function applySeo(seo) {
@@ -90,6 +95,10 @@ function renderSkills(skills) {
       <div class="tag-pills">${g.tags.map(t => `<span class="pill">${t}</span>`).join('')}</div>
     </div>`).join('');
 
+  if (typeof Chart === 'undefined') {
+    console.error('Chart.js failed to load; skipping skills chart render.');
+    return;
+  }
   const palette = ['#00f0ff','#c084fc','#ff5ea8','#ffb454','#7dffb3','#7aa2ff'];
   new Chart(document.getElementById('skillBar'), {
     type: 'bar',
