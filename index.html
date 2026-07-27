@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejas Kadam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js" defer></script>
+</head>
+<body>
+<h1 class="sr-only">Tejas Kadam, Senior Software Engineer and Front-End Architect - portfolio site with about, skills, experience and projects sections.</h1>
+<div class="beam"></div>
+<div class="scan"></div>
+
+<nav>
+  <div class="wrap">
+    <div class="brand" id="brand"></div>
+    <div class="navlinks" id="navlinks"></div>
+    <div class="status-pill"><span class="dot"></span> <span id="statusLabel"></span></div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<section>
+  <div class="bento">
+    <div class="card hero-card">
+      <div class="eyebrow" id="heroEyebrow"></div>
+      <h1 id="heroHeadline"></h1>
+      <p id="heroSub"></p>
+      <div class="cta-row">
+        <a class="btn btn-neon" id="heroPrimaryCta" href="#projects"></a>
+        <a class="btn btn-outline" id="heroSecondaryCta" href="#contact"></a>
+      </div>
+    </div>
+    <div class="card avatar-card">
+      <div class="avatar" id="avatarInitials"></div>
+      <div class="name">Tejas Kadam</div>
+      <div class="loc" id="avatarLoc"></div>
+    </div>
+    <div class="bento" id="statsRow" style="grid-column:span 12; margin:0;"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="eyebrow" id="aboutLabel"></div>
+  <div class="bento">
+    <div class="card about-card">
+      <h3>Owning a platform end to end</h3>
+      <div id="aboutParagraphs"></div>
+    </div>
+    <div class="card award-card" id="awardsList"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow" id="skillsLabel"></div>
+  <div class="bento">
+    <div class="card chart-card">
+      <h3 id="chartTitle"></h3>
+      <div class="sub" id="chartSub"></div>
+      <div class="chart-inner"><canvas id="skillBar"></canvas></div>
+    </div>
+    <div class="card tags-card" id="tagGroups"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="eyebrow" id="experienceLabel"></div>
+  <div class="bento">
+    <div class="card exp-card" id="expRows"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="eyebrow" id="projectsLabel"></div>
+  <div class="bento" id="projGrid"></div>
+</section>
+
+<section id="contact">
+  <div class="bento">
+    <div class="card contact-card">
+      <h2 id="contactHeadline"></h2>
+      <p id="contactSub"></p>
+      <div class="social" id="contactSocial"></div>
+    </div>
+  </div>
+</section>
+
+<footer id="footerNote"></footer>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

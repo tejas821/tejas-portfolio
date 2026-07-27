@@ -1,0 +1,153 @@
+{
+  "_meta_note": "PLACEHOLDER / VERIFY: numbers and dates below are pulled from your resume draft. Edit any field here to update the live site instantly - no code changes needed.",
+  "seo": {
+    "title": "Tejas Kadam | Senior Software Engineer & Front-End Architect | Angular, Micro-Frontends, AI Engineering",
+    "description": "Tejas Kadam - Senior Software Engineer & Front-End Architect (7+ years). Leads enterprise Angular micro-frontend architecture at Reserve Bank Information Technology (ReBIT), building NGAAS with Angular Signals, Nx, RAG, Agentic AI and LLM-powered features for regulated BFSI platforms.",
+    "keywords": ["Senior Software Engineer", "Front-End Architect", "Angular Developer", "Angular Signals", "Micro-Frontend Architecture", "Nx Monorepo", "Module Federation", "TypeScript Engineer", "AI Engineer", "LLM Integration", "Retrieval-Augmented Generation", "RAG Engineer", "Agentic AI", "Prompt Engineering", "Full Stack Developer", "Node.js", "Spring Boot", "FastAPI", "RESTful API Design", "Microservices Architecture", "BFSI", "FinTech", "HealthTech", "Enterprise Software Architecture", "PrimeNG", "RxJS", "Reactive Forms", "SSDLC", "OpenShift", "CI/CD", "Mumbai India"],
+    "author": "Tejas Kadam",
+    "siteUrl": "https://tejas821.github.io/tejas-portfolio/",
+    "ogImageAlt": "Tejas Kadam - Senior Software Engineer and Front-End Architect portfolio"
+  },
+  "nav": {
+    "brand": "tejas_kadam",
+    "links": [
+      {"label": "about", "href": "#about"},
+      {"label": "skills", "href": "#skills"},
+      {"label": "experience", "href": "#experience"},
+      {"label": "projects", "href": "#projects"},
+      {"label": "contact", "href": "#contact"}
+    ],
+    "statusLabel": "open_to_work"
+  },
+  "hero": {
+    "eyebrow": "Senior Software Engineer · Front-End Architect · AI Engineer",
+    "headline": "Architecting enterprise-grade Angular micro-frontends and shipping production AI on top.",
+    "headlineAccents": ["Angular", "AI"],
+    "subhead": "7+ years engineering scalable, compliance-driven platforms across Banking, Insurance and HealthTech. Leading a 10-engineer front-end team at Reserve Bank Information Technology (ReBIT), owning NGAAS end-to-end - Nx micro-frontends, Angular Signals, a JSON-driven rule engine, and applied LLM / RAG / Agentic AI features.",
+    "primaryCta": {"label": "View projects", "href": "#projects"},
+    "secondaryCta": {"label": "Contact", "href": "#contact"},
+    "avatarInitials": "TK",
+    "location": "mumbai, in · est. 2019",
+    "stats": [
+      {"value": "7+", "label": "years in production frontend engineering"},
+      {"value": "10", "label": "engineers led across 2 flagship products"},
+      {"value": "66-85%", "label": "performance & code-reuse gains delivered"},
+      {"value": "2", "label": "ReBIT innovation awards (2025, 2026)"}
+    ]
+  },
+  "about": {
+    "sectionLabel": "01 / about",
+    "paragraphs": [
+      "I own the front-end architecture for <b>NGAAS</b> (Next Generation Audit Automation System) at ReBIT (RBI) end to end - <b>Nx-based micro-frontends</b>, <b>Angular with Signals-based reactive state</b>, a custom <b>JSON-driven rule engine</b> running at O(n) time complexity, SSO integration, and a clean SSDLC / SAST / CVE-free security record.",
+      "Beyond the core platform, I design and ship <b>applied AI features</b> - automated checklist generation, LLM-powered report summarization, and an Observation Optimizer for auditor findings - backed by hands-on <b>RAG</b>, <b>Agentic AI</b>, and <b>prompt engineering</b> experience.",
+      "Before ReBIT: insurance platforms at <b>ICICI Lombard</b>, a founder stint building e-commerce and SaaS products, and healthtech engineering at <b>Fitterfly</b>."
+    ],
+    "awards": [
+      {"title": "Outstanding Innovation Award", "sub": "ReBIT · 2025 · for NGAAS application development", "icon": "star"},
+      {"title": "Spotlight Award", "sub": "ReBIT · 2026 · for continued NGAAS platform impact", "icon": "diamond"},
+      {"title": "National academic honors", "sub": "Robofest (Lawrence Tech Univ., USA), GMRT-TIFR, Technokriti", "icon": "triangle"}
+    ]
+  },
+  "skills": {
+    "sectionLabel": "02 / skills",
+    "chartTitle": "Core proficiency",
+    "chartSubtitle": "self-rated across primary engineering domains",
+    "chartData": [
+      {"label": "Angular / Signals / RxJS", "value": 96},
+      {"label": "Micro-Frontend Architecture", "value": 92},
+      {"label": "AI Engineering / LLM / RAG", "value": 80},
+      {"label": "Backend & API Engineering", "value": 74},
+      {"label": "DevSecOps / SSDLC", "value": 76},
+      {"label": "Testing & Code Quality", "value": 72}
+    ],
+    "groups": [
+      {"title": "frontend_angular", "tags": ["Angular (v1.8-21)", "Angular Signals", "AngularJS", "RxJS", "Reactive Forms", "PrimeNG", "Angular Material", "SSR", "PWA", "React", "Vue.js"]},
+      {"title": "architecture", "tags": ["Micro-Frontend Architecture", "Module Federation", "Nx Workspace", "Strategy Pattern", "Widget-Based Architecture", "JSON-Driven Rule Engines", "Enterprise Architecture"]},
+      {"title": "ai_engineering", "tags": ["LLM Integration", "Retrieval-Augmented Generation (RAG)", "Agentic AI", "Prompt Engineering", "Applied AI Feature Development"]},
+      {"title": "backend_apis", "tags": ["Node.js", "Express.js", "Spring Boot", "FastAPI", "RESTful APIs", "Microservices", "JWT", "SSO Integration", "WebSockets"]},
+      {"title": "devsecops_quality", "tags": ["OpenShift (OCP)", "SSDLC", "SAST", "CVE Remediation", "CI/CD", "Jenkins", "Jest", "Karma", "Jasmine", "TDD"]},
+      {"title": "data_platforms", "tags": ["MongoDB", "MySQL", "PostgreSQL", "Apache ECharts", "NGX Charts", "D3.js", "RevoGrid"]}
+    ]
+  },
+  "experience": {
+    "sectionLabel": "03 / experience",
+    "roles": [
+      {
+        "period": "Apr 2024 - Present",
+        "role": "Senior Software Engineer",
+        "org": "Reserve Bank Information Technology (ReBIT)",
+        "description": "Leading a 10-engineer front-end team across two flagship products (NGAAS, VIDHI CAMS). Own the Nx micro-frontend architecture, Angular Signals-based state, JSON-driven rule engine, and applied-AI feature roadmap end to end.",
+        "metricValue": "10",
+        "metricLabel": "engineers led"
+      },
+      {
+        "period": "Sept 2023 - Apr 2024",
+        "role": "Senior Software Engineer",
+        "org": "ICICI Lombard (Monocept Consulting)",
+        "description": "Introduced a 'Nano Angular / Widget-Based' micro-frontend model across four insurance lines of business; received direct appreciation from business and senior management.",
+        "metricValue": "70%",
+        "metricLabel": "code reuse"
+      },
+      {
+        "period": "Oct 2022 - Sept 2023",
+        "role": "Founder, Tech Consulting",
+        "org": "Ontic",
+        "description": "Independent consulting practice - Shopify D2C migration (v1 to v2), a 98%-desktop-performance ReactJS site, and a TDD-built Ruby on Rails blog platform.",
+        "metricValue": "98",
+        "metricLabel": "desktop perf score"
+      },
+      {
+        "period": "May 2020 - Sept 2022",
+        "role": "Software Engineer",
+        "org": "Fitterfly",
+        "description": "Built a support platform from scratch in Angular; core team member on the AngularJS to Angular 13 migration, refactoring 400+ features into modern, RxJS-backed components.",
+        "metricValue": "45%",
+        "metricLabel": "faster issue resolution"
+      }
+    ]
+  },
+  "projects": {
+    "sectionLabel": "04 / selected projects",
+    "items": [
+      {
+        "badge": "flagship · rebit",
+        "title": "NGAAS - Next Generation Audit Automation System",
+        "description": "Nx-based micro-frontends with widget composition and strategy-pattern pluggable audit rules, Angular Signals, a JSON-driven O(n) rule engine integrated with RevoGrid for Excel bulk import, OCP-deployed with a clean SSDLC/SAST/CVE record, extended with applied-AI checklist generation and report summarization.",
+        "metrics": [{"value": "7", "label": "engineers"}, {"value": "2", "label": "innovation awards"}]
+      },
+      {
+        "badge": "platform · rebit",
+        "title": "VIDHI CAMS & UDGAM",
+        "description": "Regulatory Angular platforms rebuilt for performance, with advanced charting (NGX Charts, Apache ECharts) and real-time RxJS-driven dashboards for high-frequency data.",
+        "metrics": [{"value": "66%", "label": "load-time reduction"}]
+      },
+      {
+        "badge": "architecture · icici lombard",
+        "title": "Nano Angular Micro-Frontend Architecture",
+        "description": "Widget-based micro-frontend model rolled out across Health, Travel, 2-Wheeler and 4-Wheeler insurance product lines, cutting development time and increasing reuse.",
+        "metrics": [{"value": "70%", "label": "code reuse"}]
+      },
+      {
+        "badge": "ongoing · applied ai",
+        "title": "LLM / RAG / Agentic AI Initiatives",
+        "description": "Evaluation-gated, prompt-engineered AI features shipped inside a regulated audit workflow - checklist generation, summarization, and an Observation Optimizer. Full case study in progress.",
+        "metrics": [{"value": "3", "label": "shipped AI features"}]
+      }
+    ]
+  },
+  "contact": {
+    "sectionLabel": "get in touch",
+    "headline": "Open to Senior / Staff Frontend and AI Engineering roles.",
+    "subline": "tejasdkadam821@gmail.com · +91 96192 52398 · Mumbai, India",
+    "email": "tejasdkadam821@gmail.com",
+    "phone": "+91 96192 52398",
+    "phoneHref": "+919619252398",
+    "linkedin": "https://linkedin.com/in/tejaskadam821",
+    "github": "https://github.com/tejas821",
+    "resumeLabel": "Download resume",
+    "resumeHref": "#"
+  },
+  "footer": {
+    "note": "content managed via content.json · deployed on GitHub Pages"
+  }
+}
