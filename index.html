@@ -1,107 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tejas Kadam</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Tejas Kadam — Lead Software Engineer and frontend architecture lead.">
+  <title>Tejas Kadam — Lead Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/portfolio-motion.css">
+  <script type="module" src="./app.js"></script>
 </head>
 <body>
-<h1 class="sr-only">Tejas Kadam, Senior Software Engineer and Front-End Architect - portfolio site with about, skills, experience and projects sections.</h1>
-<div class="beam"></div>
-<div class="scan"></div>
-
-<nav aria-label="Main navigation">
-  <div class="wrap">
-    <div class="brand" id="brand"></div>
-    <div class="navlinks" id="navlinks"></div>
-    <div class="status-pill"><span class="dot"></span> <span id="statusLabel"></span></div>
-  </div>
-</nav>
-
-<div class="wrap">
-
-<section>
-  <div class="bento">
-    <div class="card hero-card">
-      <div class="eyebrow" id="heroEyebrow"></div>
-      <h1 id="heroHeadline"></h1>
-      <p id="heroSub"></p>
-      <div class="cta-row">
-        <a class="btn btn-neon" id="heroPrimaryCta" href="#projects"></a>
-        <a class="btn btn-outline" id="heroSecondaryCta" href="#contact"></a>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" id="brand" href="#top" aria-label="Tejas Kadam home">tk<span>_</span></a>
+      <div class="navlinks" id="navlinks"></div>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme"><span aria-hidden="true">◐</span></button>
+        <button class="nav-copy" id="navCopyEmail" type="button">Copy email</button>
       </div>
-    </div>
-    <div class="card avatar-card">
-      <div class="avatar" id="avatarInitials"></div>
-      <div class="name">Tejas Kadam</div>
-      <div class="loc" id="avatarLoc"></div>
-    </div>
-    <div class="bento" id="statsRow" style="grid-column:span 12; margin:0;"></div>
-  </div>
-</section>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero-section wrap" aria-labelledby="heroHeadline">
+      <div class="hero-grid hero-visual-backdrop" id="heroGrid">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow"><span class="status-dot"></span><span id="heroEyebrow"></span></div>
+          <h1 id="heroHeadline">Engineering for the systems people rely on.</h1>
+          <p class="hero-sub" id="heroSub"></p>
+          <div class="hero-ctas">
+            <a class="button button-primary" id="heroPrimaryCta" href="#projects">Explore impact <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" id="heroSecondaryCta" href="#opensource">Open-source work <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span id="heroLocation"></span><span class="meta-divider"></span><span>Available for select opportunities</span></div>
+        </div>
+        <aside class="impact-card spotlight-card" aria-label="Interactive engineering impact" data-reveal>
+          <div class="impact-head"><div><span class="micro-label">FIELD NOTES / 01</span><h2>Live impact</h2></div><span class="live-mark"><i></i> IN PRODUCTION</span></div>
+          <div class="tab-group impact-tabs" id="impactTabs" role="tablist" aria-label="Impact themes"><span class="tab-indicator" aria-hidden="true"></span></div>
+          <div class="impact-visual"><img id="impactImage" src="./assets/svg/hero-architecture-animated.svg" alt="" width="640" height="400"></div>
+          <div class="impact-metrics" id="impactMetrics" role="tabpanel" aria-live="polite"></div>
+          <div class="impact-foot"><span>OUTCOMES, NOT ESTIMATES</span><span id="impactIndex">01 / 03</span></div>
+        </aside>
+      </div>
+      <div class="hero-proof" id="statsRow" aria-label="Career highlights"></div>
+    </section>
 
-<section id="about">
-  <div class="eyebrow" id="aboutLabel"></div>
-  <div class="bento">
-    <div class="card about-card">
-      <h3>Owning a platform end to end</h3>
-      <div id="aboutParagraphs"></div>
-    </div>
-    <div class="card award-card" id="awardsList"></div>
-  </div>
-</section>
+    <section class="section wrap" id="about" aria-labelledby="aboutLabel">
+      <div class="section-heading" data-reveal><span class="section-index" id="aboutLabel"></span><h2>Thoughtful systems.<br><span>Useful outcomes.</span></h2></div>
+      <div class="about-layout">
+        <article class="about-copy" id="aboutParagraphs" data-reveal></article>
+        <aside class="about-aside" data-reveal><span class="micro-label">RECOGNITION</span><div class="awards-list" id="awardsList"></div><div class="education-block" id="educationBlock"></div></aside>
+      </div>
+    </section>
 
-<section id="skills">
-  <div class="eyebrow" id="skillsLabel"></div>
-  <div class="bento">
-    <div class="card chart-card impact-card">
-      <span class="impact-kicker">ENGINEERING, MEASURED</span>
-      <h3 id="chartTitle"></h3>
-      <div class="sub" id="chartSub"></div>
-      <div class="impact-grid" id="impactGrid"></div>
-      <p class="impact-footnote">Outcomes from production platforms and product teams.</p>
-    </div>
-    <div class="card tags-card" id="tagGroups"></div>
-  </div>
-</section>
+    <section class="section section-soft" id="skills" aria-labelledby="skillsLabel">
+      <div class="wrap"><div class="section-heading section-heading-row" data-reveal><div><span class="section-index" id="skillsLabel"></span><h2>My engineering <span>toolkit.</span></h2></div><p>Practical range across frontend architecture, delivery and the operational details that keep products dependable.</p></div>
+        <div class="skills-grid" id="tagGroups"></div>
+      </div>
+    </section>
 
-<section id="experience">
-  <div class="eyebrow" id="experienceLabel"></div>
-  <div class="bento">
-    <div class="card exp-card" id="expRows"></div>
-  </div>
-</section>
+    <section class="section wrap" id="experience" aria-labelledby="experienceLabel">
+      <div class="section-heading section-heading-row" data-reveal><div><span class="section-index" id="experienceLabel"></span><h2>Built through <span>shipping.</span></h2></div><p>From embedded systems and learning tools to high-stakes platforms at enterprise scale.</p></div>
+      <div class="filter-bar" id="experienceFilters" role="group" aria-label="Filter experience by focus"></div>
+      <div class="timeline" id="expRows" aria-live="polite"></div>
+    </section>
 
-<section id="projects">
-  <div class="eyebrow" id="projectsLabel"></div>
-  <div class="bento" id="projGrid"></div>
-</section>
+    <section class="section section-soft" id="projects" aria-labelledby="projectsLabel">
+      <div class="wrap"><div class="section-heading section-heading-row" data-reveal><div><span class="section-index" id="projectsLabel"></span><h2>Selected <span>case studies.</span></h2></div><p>Architecture decisions translated into measurable product outcomes.</p></div>
+        <div class="case-grid" id="projGrid"></div>
+      </div>
+    </section>
 
-<section id="opensource">
-  <div class="eyebrow" id="openSourceLabel"></div>
-  <div class="open-source-intro">
-    <h2>Small tools. Useful ideas. <span>Published in public.</span></h2>
-    <p>TypeScript utilities built to solve focused engineering problems — available on npm and open to the community.</p>
-  </div>
-  <div class="bento" id="openSourceGrid"></div>
-</section>
+    <section class="section wrap" id="opensource" aria-labelledby="openSourceLabel">
+      <div class="section-heading section-heading-row" data-reveal><div><span class="section-index" id="openSourceLabel"></span><h2>Little packages.<br><span>Real problems.</span></h2></div><p>MIT-licensed TypeScript utilities, built in public. Pick a package to explore an example and copy the install command.</p></div>
+      <div class="oss-layout">
+        <div class="oss-explorer spotlight-card" data-reveal>
+          <div class="oss-topline"><span class="micro-label">PACKAGE PLAYGROUND / <span id="packageCount">06</span></span><a href="https://github.com/tejas821?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+          <div class="tab-group package-tabs" id="packageTabs" role="tablist" aria-label="Choose an npm package"><span class="tab-indicator" aria-hidden="true"></span></div>
+          <div class="package-preview" id="packagePreview" role="tabpanel" aria-live="polite"></div>
+        </div>
+        <aside class="oss-art" data-reveal><img id="ossArtwork" src="./assets/svg/oss-ecosystem-animated.svg" alt="Animated ecosystem of six open-source TypeScript packages" loading="lazy" width="640" height="400"><p>Small, composable tools for the parts of software that deserve better building blocks.</p></aside>
+      </div>
+      <div class="package-links-grid" id="openSourceGrid"></div>
+    </section>
 
-<section id="contact">
-  <div class="bento">
-    <div class="card contact-card">
-      <h2 id="contactHeadline"></h2>
-      <p id="contactSub"></p>
-      <div class="social" id="contactSocial"></div>
-    </div>
-  </div>
-</section>
-
-<footer id="footerNote"></footer>
-</div>
-
-<script src="app.js" defer></script>
+    <section class="section contact-section" id="contact" aria-labelledby="contactHeadline">
+      <div class="wrap contact-wrap" data-reveal><span class="section-index" id="contactLabel">06 / say hello</span><h2 id="contactHeadline">Good work starts with a conversation.</h2><p id="contactSub"></p><div class="contact-links" id="contactSocial"></div><div class="contact-email-row"><a id="contactEmail" href="mailto:tejasdkadam821@gmail.com">tejasdkadam821@gmail.com</a><button class="button button-primary copy-button" id="copyEmail" type="button">Copy email <span aria-hidden="true">⧉</span></button></div></div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span id="footerNote"></span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

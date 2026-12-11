@@ -1,45 +1,39 @@
 {
-  "_meta_note": "Portfolio content aligned with Tejas Kadam’s latest CV. Edit fields here to update the site.",
+  "_meta_note": "Profile, career history, project details, package examples and asset paths are managed from this data file.",
   "seo": {
-    "title": "Tejas Kadam | Frontend Engineering Lead | Angular, WebOps & Accessibility",
-    "description": "Frontend Engineering Lead with 7+ years of experience across regulatory platforms, insurance, health-tech and consulting. Leads a 10-engineer frontend team at ReBIT, building accessible, high-performance Angular platforms.",
+    "title": "Tejas Kadam — Lead Software Engineer & Frontend Architect",
+    "description": "Frontend engineering lead with 7+ years of experience. Leading a 10-engineer team at ReBIT across regulatory platforms; focused on Angular, accessibility, performance and application reliability.",
     "keywords": [
       "Frontend Engineering Lead",
       "Angular",
       "TypeScript",
-      "JavaScript",
-      "WebOps",
-      "Application Maintenance",
       "Micro-frontends",
       "Nx",
       "Module Federation",
+      "WebOps",
       "WCAG accessibility",
-      "Performance Engineering",
-      "CI/CD",
+      "Performance engineering",
+      "Open source",
       "Mumbai India"
     ],
     "author": "Tejas Kadam",
     "siteUrl": "https://tejas821.github.io/tejas-portfolio/",
-    "ogImageAlt": "Tejas Kadam — Frontend Engineering Lead portfolio"
+    "ogImageAlt": "Tejas Kadam — Lead Software Engineer and Frontend Architect portfolio"
   },
   "nav": {
     "brand": "tejas_kadam",
     "links": [
       {
-        "label": "about",
-        "href": "#about"
-      },
-      {
-        "label": "skills",
-        "href": "#skills"
+        "label": "work",
+        "href": "#projects"
       },
       {
         "label": "experience",
         "href": "#experience"
       },
       {
-        "label": "projects",
-        "href": "#projects"
+        "label": "skills",
+        "href": "#skills"
       },
       {
         "label": "open source",
@@ -53,48 +47,129 @@
     "statusLabel": "open_to_work"
   },
   "hero": {
-    "eyebrow": "Frontend Engineering Lead · WebOps & Application Maintenance",
-    "headline": "Building accessible, high-performance platforms that hold up in production.",
+    "eyebrow": "Lead Software Engineer · Developer Lead · Front-End Architect",
+    "headline": "I build frontend systems that stay fast, accessible, and dependable at scale.",
     "headlineAccents": [
-      "accessible",
-      "production"
+      "fast",
+      "dependable"
     ],
-    "subhead": "7+ years across regulatory platforms, insurance, health-tech and consulting. I lead a 10-engineer frontend team at ReBIT, balancing architecture and delivery with accessibility, performance and dependable production support.",
+    "subhead": "7+ years building enterprise platforms across regulatory banking, insurance and health-tech. I lead a 10-engineer frontend team at ReBIT, from architecture and technical direction through delivery and production support.",
     "primaryCta": {
-      "label": "View projects",
+      "label": "Explore impact",
       "href": "#projects"
     },
     "secondaryCta": {
-      "label": "Contact",
-      "href": "#contact"
+      "label": "Open-source work",
+      "href": "#opensource"
     },
     "avatarInitials": "TK",
-    "location": "mumbai, india · open to bengaluru / hyderabad",
+    "location": "Mumbai, India · open to Bengaluru / Hyderabad",
     "stats": [
       {
         "value": "7+",
-        "label": "years building software products"
+        "label": "years building software"
       },
       {
         "value": "10",
-        "label": "engineers led across two platforms"
+        "label": "frontend engineers led"
       },
       {
         "value": "66%",
-        "label": "faster application load time delivered"
+        "label": "load-time reduction"
       },
       {
-        "value": "70%",
-        "label": "component reuse across insurance lines"
+        "value": "6",
+        "label": "public TypeScript packages"
+      }
+    ],
+    "architectureImage": "./assets/svg/hero-architecture-animated.svg",
+    "impactTabs": [
+      {
+        "id": "performance",
+        "label": "Performance",
+        "image": "./assets/svg/perf-telemetry-animated.svg",
+        "alt": "Animated performance telemetry visualization",
+        "metrics": [
+          {
+            "value": 66,
+            "suffix": "%",
+            "label": "load-time reduction",
+            "detail": "VIDHI CAMS & UDGAM · ReBIT"
+          },
+          {
+            "value": 99,
+            "suffix": "",
+            "label": "mobile Lighthouse",
+            "detail": "Neufin · Ontic"
+          },
+          {
+            "value": 95,
+            "suffix": "",
+            "label": "SEO score",
+            "detail": "Neufin · Ontic"
+          }
+        ]
+      },
+      {
+        "id": "architecture",
+        "label": "Architecture",
+        "image": "./assets/svg/hero-architecture-animated.svg",
+        "alt": "Animated micro-frontend architecture network",
+        "metrics": [
+          {
+            "value": 10,
+            "suffix": "",
+            "label": "frontend engineers led",
+            "detail": "ReBIT · two flagship platforms"
+          },
+          {
+            "value": 70,
+            "suffix": "%",
+            "label": "component reuse",
+            "detail": "ICICI Lombard · four product lines"
+          },
+          {
+            "value": 400,
+            "suffix": "+",
+            "label": "features migrated",
+            "detail": "Fitterfly · AngularJS → Angular 13"
+          }
+        ]
+      },
+      {
+        "id": "opensource",
+        "label": "Open source",
+        "image": "./assets/svg/oss-ecosystem-animated.svg",
+        "alt": "Animated constellation of open-source packages",
+        "metrics": [
+          {
+            "value": 6,
+            "suffix": "",
+            "label": "MIT TypeScript packages",
+            "detail": "Published on npm"
+          },
+          {
+            "value": 6,
+            "suffix": "",
+            "label": "packages with tests & CI",
+            "detail": "Open-source contributions"
+          },
+          {
+            "value": 70,
+            "suffix": "–80%",
+            "label": "API/DB response-time reduction",
+            "detail": "Fitterfly"
+          }
+        ]
       }
     ]
   },
   "about": {
     "sectionLabel": "01 / about",
     "paragraphs": [
-      "I lead frontend engineering for two flagship regulatory platforms at <b>Reserve Bank Information Technology (ReBIT)</b>, covering architecture, delivery, production support and engineering quality. My day-to-day toolkit includes Angular, TypeScript, Nx monorepos, Module Federation and reusable design-system patterns.",
-      "I care about making enterprise software work for everyone. At ReBIT, I have contributed to accessibility work aligned with <b>WCAG 1.0 and WCAG 2.0</b>, alongside responsive UI engineering and performance improvements that reduced application load time by 66%.",
-      "Before ReBIT, I led frontend work across four insurance product lines at <b>ICICI Lombard</b>, consulted for e-commerce and SaaS clients, and helped modernise health-tech products at <b>Fitterfly</b>."
+      "I am a <b>Lead Software Engineer and frontend architecture lead</b> with 7+ years across banking, insurance, health-tech and consulting. At <b>ReBIT</b>, I lead a 10-engineer frontend team across flagship regulatory platforms, owning architecture, delivery, engineering quality and production support.",
+      "My work spans <b>Angular, TypeScript, Nx, Module Federation, micro-frontends and accessible UI</b>. I contributed to accessibility work aligned with <b>WCAG 1.0 and WCAG 2.0</b>, and helped deliver a 66% load-time reduction across VIDHI CAMS and UDGAM.",
+      "Outside my day job, I publish small TypeScript tools on npm and enjoy taking tricky platform problems from root cause to a reliable release."
     ],
     "awards": [
       {
@@ -104,18 +179,33 @@
       },
       {
         "title": "Outstanding Innovation Award",
-        "sub": "ReBIT · 2025 · NGAAS platform development",
+        "sub": "ReBIT · 2025 · NGAAS development",
         "icon": "star"
       }
+    ],
+    "education": [
+      {
+        "degree": "B.E. · Electronics & Telecommunication",
+        "school": "Pillai College of Engineering · University of Mumbai · 2016–2019"
+      },
+      {
+        "degree": "Diploma · Electronics & Telecommunication",
+        "school": "D. R. Kakade College of Engineering and Polytechnic · 2013–2016"
+      }
+    ],
+    "certifications": [
+      "Advanced Angular Development",
+      "Advanced Angular Topics",
+      "Meta Professional Certificate · Introduction to Software Engineering",
+      "Fundamentals of Java Programming",
+      "Cutshort Certified JavaScript · Advanced"
     ]
   },
   "skills": {
-    "sectionLabel": "02 / skills",
-    "chartTitle": "Engineering focus",
-    "chartSubtitle": "Areas I work in every day",
+    "sectionLabel": "02 / capabilities",
     "groups": [
       {
-        "title": "frontend_engineering",
+        "title": "Frontend systems",
         "tags": [
           "Angular 1.8–21",
           "TypeScript",
@@ -129,7 +219,7 @@
         ]
       },
       {
-        "title": "architecture_performance",
+        "title": "Architecture & performance",
         "tags": [
           "Nx monorepos",
           "Module Federation",
@@ -141,7 +231,7 @@
         ]
       },
       {
-        "title": "webops_quality",
+        "title": "Reliability & delivery",
         "tags": [
           "Application maintenance",
           "Production support",
@@ -151,152 +241,301 @@
           "CVE remediation",
           "OpenShift",
           "CI/CD",
-          "Jenkins"
-        ]
-      },
-      {
-        "title": "testing_delivery",
-        "tags": [
+          "Jenkins",
           "Jest",
           "Karma",
-          "Jasmine",
-          "Git",
-          "Webpack",
-          "Vite",
-          "Agile delivery",
-          "Code reviews",
-          "Mentoring"
+          "Jasmine"
         ]
       },
       {
-        "title": "platforms_integrations",
+        "title": "Cloud & integrations",
         "tags": [
-          "Shopify / Liquid",
-          "CMS integration",
-          "Salesforce",
           "AWS",
           "Docker",
           "Kubernetes",
+          "Shopify / Liquid",
+          "Salesforce",
+          "CMS integration",
           "FastAPI",
           "Spring Boot",
           "Python"
         ]
       }
-    ],
-    "impact": [
-      {
-        "value": "66%",
-        "label": "faster application load time",
-        "detail": "ReBIT · VIDHI CAMS & UDGAM"
-      },
-      {
-        "value": "70%",
-        "label": "component reuse",
-        "detail": "ICICI Lombard · 4 product lines"
-      },
-      {
-        "value": "45%",
-        "label": "faster issue resolution",
-        "detail": "Fitterfly · support platform"
-      }
     ]
   },
   "experience": {
-    "sectionLabel": "03 / experience",
+    "sectionLabel": "03 / career timeline",
+    "filters": [
+      {
+        "id": "all",
+        "label": "All"
+      },
+      {
+        "id": "microfrontend-performance",
+        "label": "Micro-frontends & Perf"
+      },
+      {
+        "id": "leadership-scale",
+        "label": "Leadership & Scale"
+      },
+      {
+        "id": "ai-tooling",
+        "label": "AI & Tooling"
+      },
+      {
+        "id": "fullstack-cloud",
+        "label": "Full-Stack & Cloud"
+      }
+    ],
     "roles": [
       {
-        "period": "Apr 2024 - Present",
+        "period": "Apr 2024 – Present",
         "role": "Lead Software Engineer",
         "org": "Reserve Bank Information Technology (ReBIT)",
-        "description": "Lead a 10-engineer frontend team across two flagship regulatory platforms. Own frontend architecture, delivery, code quality and production support; partner across Product, UX, QA and Security. Delivered 66% faster application load time and designed a backend-driven rule engine. Contributed to WCAG 1.0 and WCAG 2.0 accessibility efforts.",
+        "domain": "leadership-scale",
+        "context": "Lead a 10-engineer frontend team across NGAAS and flagship regulatory platforms. Partner with Product, UX, QA, Security and business teams from requirements through release.",
+        "architecture": "Nx monorepos, Angular 21, Signals, Module Federation, micro-frontends, reusable components and JSON/backend-driven audit rules. Own maintenance, production support, SAST, CVE remediation and OpenShift releases.",
+        "impact": "66% load-time reduction across VIDHI CAMS & UDGAM. Business users configure audit forms without application releases. Contributed to WCAG 1.0 and WCAG 2.0 accessibility efforts.",
+        "tags": [
+          "Angular 21",
+          "Nx",
+          "Module Federation",
+          "WCAG",
+          "WebOps",
+          "OpenShift"
+        ],
         "metricValue": "66%",
         "metricLabel": "load-time reduction"
       },
       {
-        "period": "Sept 2023 - Apr 2024",
+        "period": "Sep 2023 – Apr 2024",
         "role": "Senior Software Engineer",
-        "org": "ICICI Lombard (Monocept Consulting)",
-        "description": "Frontend technical lead across four insurance lines. Designed a widget-based Angular micro-frontend architecture and improved performance by 20%, while guiding code reviews, delivery and stakeholder alignment.",
+        "org": "ICICI Lombard · via Monocept Consulting",
+        "domain": "microfrontend-performance ai-tooling",
+        "context": "Frontend technical lead across Health, Travel, 2-Wheeler and 4-Wheeler insurance product lines. Aligned delivery with stakeholders and guided code reviews.",
+        "architecture": "Designed Nano Angular widget micro-frontends and reusable components across four lines; connected analytics, SEO, funnels and heatmap feedback to frontend improvements. Used LLM APIs for test-case generation.",
+        "impact": "70% component reuse and 20% performance improvement across product lines.",
+        "tags": [
+          "Angular",
+          "Micro-frontends",
+          "Google Analytics",
+          "SEO",
+          "LLM test automation"
+        ],
         "metricValue": "70%",
-        "metricLabel": "code reuse"
+        "metricLabel": "component reuse"
       },
       {
-        "period": "Oct 2022 - Sept 2023",
-        "role": "Founder, Tech Consulting",
+        "period": "Oct 2022 – Sep 2023",
+        "role": "Founder & Technology Consultant",
         "org": "Ontic",
-        "description": "Provided frontend technical leadership for e-commerce, SaaS and product clients. Delivered Shopify/Liquid builds, CMS and Salesforce integrations, Angular modernisation and performance/SEO improvements.",
-        "metricValue": "98",
-        "metricLabel": "desktop perf score"
+        "domain": "fullstack-cloud",
+        "context": "Provided end-to-end frontend and technology leadership for e-commerce, SaaS and product clients, including international collaboration across Singapore and Australia.",
+        "architecture": "Shopify/Liquid migrations, CMS and Salesforce integrations, Angular 11–15 modernisation, React, OpenAI GPT API integration and AWS operations.",
+        "impact": "Neufin Lighthouse: 98 desktop / 99 mobile, SEO 95. Investigated and resolved AWS Route 53 production issue through RCA.",
+        "tags": [
+          "Shopify",
+          "Liquid",
+          "Salesforce",
+          "OpenAI API",
+          "AWS",
+          "SEO"
+        ],
+        "metricValue": "99",
+        "metricLabel": "mobile Lighthouse"
       },
       {
-        "period": "May 2020 - Sept 2022",
+        "period": "May 2020 – Sep 2022",
         "role": "Software Engineer",
         "org": "Fitterfly",
-        "description": "Helped migrate 400+ features from AngularJS to Angular 13. Built an Angular support platform from scratch, reducing issue-resolution time by 45%, and improved API response times by approximately 70–80%.",
-        "metricValue": "45%",
-        "metricLabel": "faster issue resolution"
+        "domain": "microfrontend-performance",
+        "context": "Modernised health-tech workflows and data paths; contributed to mentoring, code reviews, interviewing and onboarding.",
+        "architecture": "Migrated 400+ features from AngularJS to Angular 13; built an Angular Support Platform and an AWS Lambda pipeline for BLE and Excel telemetry.",
+        "impact": "45% faster issue resolution and approximately 70–80% lower API/database response times.",
+        "tags": [
+          "AngularJS → Angular 13",
+          "AWS Lambda",
+          "BLE telemetry",
+          "RxJS"
+        ],
+        "metricValue": "400+",
+        "metricLabel": "features migrated"
+      },
+      {
+        "period": "Dec 2019 – May 2020",
+        "role": "Software Trainee",
+        "org": "X10 Learning Labs",
+        "domain": "fullstack-cloud",
+        "context": "Built responsive PWA and website experiences for learning products.",
+        "architecture": "HTML5, SCSS, JavaScript and interactive math-puzzle games using Phaser 3.",
+        "impact": "Shipped responsive web experiences and interactive browser-based learning games.",
+        "tags": [
+          "PWA",
+          "JavaScript",
+          "Phaser 3"
+        ],
+        "metricValue": "PWA",
+        "metricLabel": "responsive web apps"
+      },
+      {
+        "period": "Jun 2019 – Dec 2019",
+        "role": "Research & Development Specialist",
+        "org": "Nexa Mumbai",
+        "domain": "fullstack-cloud",
+        "context": "Built web interfaces and connected embedded hardware to browser-facing tools.",
+        "architecture": "AngularJS website with HC-12 RF and ESP32 modules integrated to a dsPIC30F controller.",
+        "impact": "Enabled real-time hardware-to-web communication.",
+        "tags": [
+          "AngularJS",
+          "ESP32",
+          "HC-12 RF",
+          "dsPIC30F"
+        ],
+        "metricValue": "IoT",
+        "metricLabel": "hardware-to-web"
       }
     ]
   },
   "projects": {
-    "sectionLabel": "04 / selected projects",
+    "sectionLabel": "04 / selected case studies",
     "items": [
       {
-        "badge": "flagship · rebit",
-        "title": "NGAAS — Next Generation Audit Automation System",
-        "description": "Frontend architecture for a regulatory audit platform using Nx, Angular, Module Federation and reusable components. Built a JSON/backend-driven rule engine so business users can configure audit forms without application releases; contributed to WCAG 1.0 and 2.0 accessibility work.",
+        "id": "ngaas",
+        "badge": "FLAGSHIP · REGULATORY TECHNOLOGY",
+        "title": "NGAAS · Next Generation Audit Automation System",
+        "domain": "Leadership & Scale",
+        "context": "A configurable audit platform for regulatory workflows, led from frontend architecture through delivery and production readiness.",
+        "architecture": "Nx monorepo · Angular 21 · Signals · Module Federation · micro-frontends · reusable components · JSON/backend-driven rule engine.",
+        "impact": "Business users configure audit forms without app releases. Led 10 engineers; WCAG contribution, SAST/CVE remediation and OpenShift readiness.",
+        "tags": [
+          "Angular 21",
+          "Nx",
+          "Signals",
+          "Module Federation",
+          "WCAG",
+          "OpenShift"
+        ],
         "metrics": [
           {
             "value": "10",
             "label": "engineers led"
           },
           {
-            "value": "WCAG",
-            "label": "accessibility contribution"
+            "value": "0",
+            "label": "releases for rule changes"
           }
-        ]
+        ],
+        "visual": "./assets/svg/hero-architecture-animated.svg"
       },
       {
-        "badge": "platforms · rebit",
+        "id": "vidhi-udgam",
+        "badge": "PLATFORM · PERFORMANCE",
         "title": "VIDHI CAMS & UDGAM",
-        "description": "Angular regulatory platforms improved through lazy loading, rendering and bundle optimisation, with responsive dashboards and charting.",
+        "domain": "Micro-frontends & Perf",
+        "context": "Regulatory Angular platforms with responsive workflows and high-frequency data dashboards.",
+        "architecture": "Angular interfaces, charting, lazy loading, rendering and bundle optimisation.",
+        "impact": "66% lower application load time; contributed to accessible, responsive UI work.",
+        "tags": [
+          "Angular",
+          "Performance",
+          "Accessibility",
+          "Dashboards"
+        ],
         "metrics": [
           {
             "value": "66%",
             "label": "load-time reduction"
           }
-        ]
+        ],
+        "visual": "./assets/svg/perf-telemetry-animated.svg"
       },
       {
-        "badge": "architecture · icici lombard",
-        "title": "Nano Angular Micro-Frontend",
-        "description": "Widget-based architecture deployed across Health, Travel, 2-Wheeler and 4-Wheeler insurance product lines, enabling teams to share components and deliver consistently.",
+        "id": "nano-angular",
+        "badge": "INSURANCE · REUSE",
+        "title": "Nano Angular Micro-Frontends",
+        "domain": "Micro-frontends & Perf",
+        "context": "Frontend architecture spanning four insurance product lines: Health, Travel, 2-Wheeler and 4-Wheeler.",
+        "architecture": "Widget-based Angular micro-frontends and shared components, supported by analytics and funnel feedback.",
+        "impact": "70% component reuse, 20% performance gain; LLM APIs helped automate test-case generation.",
+        "tags": [
+          "Angular",
+          "Micro-frontends",
+          "Analytics",
+          "LLM tooling"
+        ],
         "metrics": [
           {
             "value": "70%",
             "label": "component reuse"
+          },
+          {
+            "value": "20%",
+            "label": "performance gain"
           }
-        ]
+        ],
+        "visual": "./assets/svg/hero-architecture-animated.svg"
       },
       {
-        "badge": "open source · typescript",
-        "title": "Small, focused TypeScript libraries",
-        "description": "MIT-licensed packages including rule-lite, chunk-lite, validators-lite, state-machine-lite, entitlement-lite and agent-tool-lite, supported by unit tests and CI.",
+        "id": "ontic-neufin",
+        "badge": "CONSULTING · E-COMMERCE",
+        "title": "Ontic & Neufin delivery",
+        "domain": "Full-Stack & Cloud",
+        "context": "End-to-end frontend consulting for e-commerce, SaaS and product clients.",
+        "architecture": "Shopify/Liquid, CMS/Salesforce, Angular modernisation, React, OpenAI GPT API and AWS.",
+        "impact": "Neufin: 98 desktop / 99 mobile Lighthouse, SEO 95. Resolved Route 53 incident through RCA.",
+        "tags": [
+          "Shopify",
+          "Salesforce",
+          "Angular",
+          "AWS",
+          "Lighthouse"
+        ],
         "metrics": [
           {
-            "value": "6",
-            "label": "published libraries"
+            "value": "98/99",
+            "label": "desktop / mobile"
+          },
+          {
+            "value": "95",
+            "label": "SEO score"
           }
-        ]
+        ],
+        "visual": "./assets/svg/hero-architecture-animated.svg"
+      },
+      {
+        "id": "fitterfly",
+        "badge": "HEALTH-TECH · MIGRATION",
+        "title": "Fitterfly platform modernisation",
+        "domain": "Full-Stack & Cloud",
+        "context": "AngularJS-to-Angular migration and health-tech support and telemetry workflows.",
+        "architecture": "400+ features migrated to Angular 13, RxJS patterns, Support Platform and AWS Lambda BLE/Excel pipeline.",
+        "impact": "45% faster issue resolution and 70–80% lower database/API response times.",
+        "tags": [
+          "Angular 13",
+          "RxJS",
+          "AWS Lambda",
+          "Telemetry"
+        ],
+        "metrics": [
+          {
+            "value": "400+",
+            "label": "features migrated"
+          },
+          {
+            "value": "45%",
+            "label": "faster resolution"
+          }
+        ],
+        "visual": "./assets/svg/perf-telemetry-animated.svg"
       }
     ]
   },
   "contact": {
     "sectionLabel": "get in touch",
-    "headline": "Let’s build products that work beautifully—and reliably.",
+    "headline": "Let’s make the next release count.",
     "subline": "Mumbai, India · Open to Bengaluru / Hyderabad relocation",
     "email": "tejasdkadam821@gmail.com",
-    "phone": "+91 96192 52398",
+    "phone": "+91 9619252398",
     "phoneHref": "+919619252398",
     "linkedin": "https://linkedin.com/in/tejaskadam821",
     "github": "https://github.com/tejas821",
@@ -304,53 +543,79 @@
     "resumeHref": "#"
   },
   "footer": {
-    "note": "Built with care · content managed via content.json"
+    "note": "Designed for the details · built with HTML, CSS & vanilla JavaScript · content managed via content.json"
   },
   "openSource": {
     "sectionLabel": "05 / open source & npm",
+    "artwork": "./assets/svg/oss-ecosystem-animated.svg",
     "packages": [
       {
         "name": "rule-lite",
-        "description": "Dependency-free TypeScript rules for dynamic forms, feature flags and business logic.",
         "tag": "RULE ENGINE",
+        "description": "Tiny TypeScript engine for JSON-defined conditions, dynamic forms, feature flags and business rules.",
         "url": "https://www.npmjs.com/package/rule-lite",
-        "repo": "https://github.com/tejas821/rule-lite"
+        "repo": "https://github.com/tejas821/rule-lite",
+        "install": "npm i rule-lite",
+        "snippet": "import { evaluate } from \"rule-lite\";\nconst rule = { all: [\n  { field: \"age\", operator: \"gte\", value: 18 },\n  { field: \"country\", operator: \"eq\", value: \"IN\" }\n] };\nconst eligible = evaluate(rule, applicant);\nif (eligible) submitForReview(applicant);",
+        "license": "MIT"
       },
       {
         "name": "chunk-lite",
-        "description": "Token-aware text chunking for RAG pipelines, with configurable overlap and sentence boundaries.",
         "tag": "RAG / TEXT",
+        "description": "Token-aware text chunking with configurable overlap and sentence-boundary awareness.",
         "url": "https://www.npmjs.com/package/chunk-lite",
-        "repo": "https://github.com/tejas821/chunk-lite"
+        "repo": "https://github.com/tejas821/chunk-lite",
+        "install": "npm i chunk-lite",
+        "snippet": "import { chunkText } from \"chunk-lite\";\nconst chunks = chunkText(longDocument, {\n  maxTokens: 300,\n  overlapTokens: 50\n});\nfor (const chunk of chunks) {\n  await embedAndStore(chunk.text, chunk.index);\n}",
+        "license": "MIT"
       },
       {
         "name": "validators-lite",
+        "tag": "ANGULAR FORMS",
         "description": "Composable cross-field validators for Angular Reactive Forms.",
-        "tag": "ANGULAR",
         "url": "https://www.npmjs.com/package/validators-lite",
-        "repo": "https://github.com/tejas821/validators-lite"
+        "repo": "https://github.com/tejas821/validators-lite",
+        "install": "npm i validators-lite",
+        "snippet": "import { FormGroup, FormControl } from \"@angular/forms\";\nimport { dateRange, conditionalRequired } from \"validators-lite\";\nconst form = new FormGroup({\n  start: new FormControl(\"\"), end: new FormControl(\"\"),\n  country: new FormControl(\"\"), state: new FormControl(\"\")\n}, { validators: [dateRange(\"start\", \"end\")] });",
+        "license": "MIT"
       },
       {
         "name": "state-machine-lite",
-        "description": "A minimal finite state machine for workflows, approvals and guarded transitions.",
-        "tag": "STATE / WORKFLOW",
+        "tag": "WORKFLOW",
+        "description": "A minimal finite state machine for approval workflows and guarded transitions.",
         "url": "https://www.npmjs.com/package/state-machine-lite",
-        "repo": "https://github.com/tejas821/state-machine-lite"
+        "repo": "https://github.com/tejas821/state-machine-lite",
+        "install": "npm i state-machine-lite",
+        "snippet": "import { createMachine } from \"state-machine-lite\";\nconst machine = createMachine({\n  initial: \"draft\",\n  states: [\"draft\", \"review\", \"approved\"],\n  transitions: [{ from: \"draft\", event: \"submit\", to: \"review\" }]\n});\nif (machine.can(\"submit\")) machine.transition(\"submit\");",
+        "license": "MIT"
       },
       {
         "name": "entitlement-lite",
-        "description": "Framework-agnostic RBAC / ABAC permissions powered by rule-lite.",
         "tag": "ACCESS CONTROL",
+        "description": "Framework-agnostic RBAC/ABAC permission checks built on rule-lite.",
         "url": "https://www.npmjs.com/package/entitlement-lite",
-        "repo": "https://github.com/tejas821/entitlement-lite"
+        "repo": "https://github.com/tejas821/entitlement-lite",
+        "install": "npm i entitlement-lite",
+        "snippet": "import { EntitlementEngine } from \"entitlement-lite\";\nconst access = new EntitlementEngine([\n  { name: \"editor\", permissions: [\n    { action: \"view\", resource: \"invoice\" },\n    { action: \"edit\", resource: \"invoice\" }\n  ] }\n]);\nconst canEdit = access.can({ roles: [\"editor\"] }, \"edit\", \"invoice\");",
+        "license": "MIT"
       },
       {
         "name": "agent-tool-lite",
-        "description": "Define an LLM tool once, generate its schema and validate model arguments.",
         "tag": "AI TOOLING",
+        "description": "Define model tools once, generate schemas and validate model arguments before execution.",
         "url": "https://www.npmjs.com/package/agent-tool-lite",
-        "repo": "https://github.com/tejas821/agent-tool-lite"
+        "repo": "https://github.com/tejas821/agent-tool-lite",
+        "install": "npm i agent-tool-lite",
+        "snippet": "import { defineTool, toJSONSchema, validateArgs } from \"agent-tool-lite\";\nconst lookup = defineTool({\n  name: \"lookup\", description: \"Look up an account\",\n  parameters: { id: { type: \"string\", required: true } }\n});\nconst schema = toJSONSchema(lookup);\nconst result = validateArgs(lookup, modelCall.arguments);",
+        "license": "MIT"
       }
     ]
+  },
+  "creative": {
+    "heroBackground": null,
+    "heroArchitecture": "./assets/svg/hero-architecture-animated.svg",
+    "performance": "./assets/svg/perf-telemetry-animated.svg",
+    "openSource": "./assets/svg/oss-ecosystem-animated.svg",
+    "caseStudy": "./assets/svg/hero-architecture-animated.svg"
   }
 }
