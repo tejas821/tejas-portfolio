@@ -7,14 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js" defer></script>
 </head>
 <body>
 <h1 class="sr-only">Tejas Kadam, Senior Software Engineer and Front-End Architect - portfolio site with about, skills, experience and projects sections.</h1>
 <div class="beam"></div>
 <div class="scan"></div>
 
-<nav>
+<nav aria-label="Main navigation">
   <div class="wrap">
     <div class="brand" id="brand"></div>
     <div class="navlinks" id="navlinks"></div>
@@ -58,10 +57,12 @@
 <section id="skills">
   <div class="eyebrow" id="skillsLabel"></div>
   <div class="bento">
-    <div class="card chart-card">
+    <div class="card chart-card impact-card">
+      <span class="impact-kicker">ENGINEERING, MEASURED</span>
       <h3 id="chartTitle"></h3>
       <div class="sub" id="chartSub"></div>
-      <div class="chart-inner"><canvas id="skillBar"></canvas></div>
+      <div class="impact-grid" id="impactGrid"></div>
+      <p class="impact-footnote">Outcomes from production platforms and product teams.</p>
     </div>
     <div class="card tags-card" id="tagGroups"></div>
   </div>
@@ -77,6 +78,15 @@
 <section id="projects">
   <div class="eyebrow" id="projectsLabel"></div>
   <div class="bento" id="projGrid"></div>
+</section>
+
+<section id="opensource">
+  <div class="eyebrow" id="openSourceLabel"></div>
+  <div class="open-source-intro">
+    <h2>Small tools. Useful ideas. <span>Published in public.</span></h2>
+    <p>TypeScript utilities built to solve focused engineering problems — available on npm and open to the community.</p>
+  </div>
+  <div class="bento" id="openSourceGrid"></div>
 </section>
 
 <section id="contact">

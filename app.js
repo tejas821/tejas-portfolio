@@ -9,6 +9,7 @@ async function loadContent() {
     ['skills', () => renderSkills(data.skills)],
     ['experience', () => renderExperience(data.experience)],
     ['projects', () => renderProjects(data.projects)],
+    ['openSource', () => renderOpenSource(data.openSource)],
     ['contact', () => renderContact(data.contact, data.footer)],
     ['structuredData', () => renderStructuredData(data)]
   ];
@@ -91,36 +92,16 @@ function renderSkills(skills) {
   document.getElementById('chartSub').textContent = skills.chartSubtitle;
   document.getElementById('tagGroups').innerHTML = skills.groups.map(g => `
     <div class="tag-row">
-      <div class="tag-row-title">${g.title}</div>
+      <div class="tag-row-title">${g.title.replace(/_/g, ' ')}</div>
       <div class="tag-pills">${g.tags.map(t => `<span class="pill">${t}</span>`).join('')}</div>
     </div>`).join('');
 
-  if (typeof Chart === 'undefined') {
-    console.error('Chart.js failed to load; skipping skills chart render.');
-    return;
-  }
-  const palette = ['#00f0ff','#c084fc','#ff5ea8','#ffb454','#7dffb3','#7aa2ff'];
-  new Chart(document.getElementById('skillBar'), {
-    type: 'bar',
-    data: {
-      labels: skills.chartData.map(d => d.label),
-      datasets: [{
-        data: skills.chartData.map(d => d.value),
-        backgroundColor: skills.chartData.map((_, i) => palette[i % palette.length]),
-        borderRadius: 6,
-        barThickness: 22
-      }]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true, maintainAspectRatio: false,
-      scales: {
-        x: { max: 100, grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: '#5c6178', font: { size: 10 } } },
-        y: { grid: { display: false }, ticks: { color: '#9aa1b4', font: { size: 11.5 } } }
-      },
-      plugins: { legend: { display: false } }
-    }
-  });
+  document.getElementById('impactGrid').innerHTML = (skills.impact || []).map((item, index) => `
+    <div class="impact-item" style="--impact-index:${index}">
+      <span class="impact-value">${item.value}</span>
+      <span class="impact-label">${item.label}</span>
+      <span class="impact-detail">${item.detail}</span>
+    </div>`).join('');
 }
 
 function renderExperience(experience) {
@@ -145,15 +126,50 @@ function renderProjects(projects) {
     </div>`).join('');
 }
 
+function renderOpenSource(openSource) {
+  if (!openSource) return;
+  document.getElementById('openSourceLabel').innerHTML = '<b>' + openSource.sectionLabel.split(' / ')[0] + ' /</b> ' + openSource.sectionLabel.split(' / ')[1];
+  document.getElementById('openSourceGrid').innerHTML = openSource.packages.map((pkg, index) => `
+    <article class="card package-card" style="--package-index:${index}">
+      <div class="package-topline"><span class="package-symbol">npm</span><span class="package-tag">${pkg.tag}</span></div>
+      <h3>${pkg.name}</h3>
+      <p>${pkg.description}</p>
+      <div class="package-links">
+        <a href="${pkg.url}" target="_blank" rel="noopener noreferrer">View on npm <span aria-hidden="true">↗</span></a>
+        <a href="${pkg.repo}" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>`).join('');
+}
+
 function renderContact(contact, footer) {
   document.getElementById('contactHeadline').textContent = contact.headline;
   document.getElementById('contactSub').textContent = contact.subline;
   document.getElementById('contactSocial').innerHTML = `
-    <a href="mailto:${contact.email}">Email</a>
+    <div class="email-action">
+      <a class="email-link" href="mailto:${contact.email}" aria-label="Email ${contact.email}">${contact.email}</a>
+      <button class="copy-email" id="copyEmail" type="button" aria-label="Copy email address">Copy email</button>
+      <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+    </div>
     ${contact.phone ? `<a href="tel:${contact.phoneHref || contact.phone}">${contact.phone}</a>` : ''}
-    <a href="${contact.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="${contact.github}" target="_blank" rel="noopener">GitHub</a>
+    <a href="${contact.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="${contact.github}" target="_blank" rel="noopener noreferrer">GitHub</a>
   `;
+  document.getElementById('copyEmail').addEventListener('click', async () => {
+    const feedback = document.getElementById('copyFeedback');
+    try {
+      await navigator.clipboard.writeText(contact.email);
+      feedback.textContent = 'Email copied';
+    } catch (error) {
+      const input = document.createElement('textarea');
+      input.value = contact.email;
+      input.setAttribute('readonly', '');
+      input.style.position = 'fixed'; input.style.opacity = '0';
+      document.body.appendChild(input); input.select();
+      const copied = document.execCommand('copy'); input.remove();
+      feedback.textContent = copied ? 'Email copied' : 'Copy unavailable — select the address';
+    }
+    window.setTimeout(() => { feedback.textContent = ''; }, 3000);
+  });
   document.getElementById('footerNote').textContent = footer.note;
 }
 
